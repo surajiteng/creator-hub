@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Digital Assets & Portfolio</title>
+    <!-- Tailwind CSS CDN (Direct styling ke liye) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-white font-sans antialiased">
+
+    <!-- Navbar -->
+    <nav class="border-b border-slate-800 px-6 py-4 flex justify-between items-center max-w-6xl mx-auto">
+        <div class="text-xl font-bold tracking-wider text-indigo-400">CREATOR<span class="text-white">HUB</span></div>
+        <a href="#assets" class="bg-indigo-600 hover:bg-indigo-500 px-4 py-2 rounded-lg text-sm font-medium transition">Explore Assets</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="text-center py-20 px-4 max-w-3xl mx-auto">
+        <span class="bg-indigo-950 text-indigo-300 text-xs font-semibold px-3 py-1 rounded-full border border-indigo-800">Built by an Engineering Student</span>
+        <h1 class="text-4xl md:text-5xl font-extrabold mt-6 leading-tight">
+            High-Quality B-Rolls & Digital Assets for <span class="text-indigo-400">Creators</span>
+        </h1>
+        <p class="text-slate-400 mt-4 text-lg">
+            Clean, aesthetic video clips, overlays, and custom tools designed to level up your content.
+        </p>
+        <div class="mt-8 flex justify-center gap-4">
+            <a href="#assets" class="bg-white text-slate-950 font-semibold px-6 py-3 rounded-lg hover:bg-slate-200 transition">Browse Collection</a>
+            <a href="#contact" class="border border-slate-700 hover:border-slate-500 px-6 py-3 rounded-lg font-medium transition">Contact Me</a>
+        </div>
+    </header>
+
+    <!-- Assets Grid Section -->
+    <section id="assets" class="max-w-6xl mx-auto px-6 py-12">
+        <h2 class="text-2xl font-bold mb-8">Featured Digital Assets</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            
+            <!-- Card 1 -->
+            <div class="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden hover:border-indigo-500 transition">
+                <div class="h-44 bg-gradient-to-tr from-indigo-900 to-purple-800 flex items-center justify-center">
+                    <span class="text-sm font-medium text-indigo-200">[ Preview: Aesthetic Train B-Roll ]</span>
+                </div>
+                <div class="p-5">
+                    <div class="flex justify-between items-center">
+                        <h3 class="font-bold text-lg">Mumbai Morning B-Roll Pack</h3>
+                        <span class="text-emerald-400 font-semibold text-sm">FREE</span>
+                    </div>
+                    <p class="text-slate-400 text-sm mt-2">5 high-bitrate 1080p clips shot on mobile. Ready for YouTube & Reels.</p>
+                    <button onclick="alert('Download link yahan add kar sakte hain!')" class="w-full mt-4 bg-slate-800 hover:bg-indigo-600 py-2 rounded-lg text-sm font-medium transition">
+                        Download Pack
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden hover:border-indigo-500 transition">
+                <div class="h-44 bg-gradient-to-tr from-emerald-900 to-teal-800 flex items-center justify-center">
+                    <span class="text-sm font-medium text-emerald-200">[ Preview: 2D Motion Overlays ]</span>
+                </div>
+                <div class="p-5">
+                    <div class="flex justify-between items-center">
+                        <h3 class="font-bold text-lg">Minimal Arrow & Text Overlays</h3>
+                        <span class="text-indigo-400 font-semibold text-sm">₹99</span>
+                    </div>
+                    <p class="text-slate-400 text-sm mt-2">Transparent 2D animated elements for tech and educational videos.</p>
+                    <button onclick="alert('UPI QR ya WhatsApp link yahan laga sakte hain!')" class="w-full mt-4 bg-slate-800 hover:bg-indigo-600 py-2 rounded-lg text-sm font-medium transition">
+                        Get Asset
+                    </button>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-slate-900 border border-slate-800 rounded-xl overflow-hidden hover:border-indigo-500 transition">
+                <div class="h-44 bg-gradient-to-tr from-amber-900 to-orange-800 flex items-center justify-center">
+                    <span class="text-sm font-medium text-amber-200">[ Preview: Multi-Audio MKV Tool ]</span>
+                </div>
+                <div class="p-5">
+                    <div class="flex justify-between items-center">
+                        <h3 class="font-bold text-lg">Multi-Language Video Guide</h3>
+                        <span class="text-emerald-400 font-semibold text-sm">FREE</span>
+                    </div>
+                    <p class="text-slate-400 text-sm mt-2">Step-by-step FFmpeg commands to merge multiple audio tracks in MKV.</p>
+                    <button onclick="alert('Guide open hogi!')" class="w-full mt-4 bg-slate-800 hover:bg-indigo-600 py-2 rounded-lg text-sm font-medium transition">
+                        View Guide
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="border-t border-slate-800 text-center py-10 mt-12 text-slate-400 text-sm">
+        <p>Want custom edits or assets? DM me on Instagram or WhatsApp.</p>
+        <p class="mt-2 text-slate-600">© 2026 CreatorHub. Built from scratch.</p>
+    </footer>
+
+</body>
+</html>
